@@ -1,0 +1,16 @@
+%% Quant Research OS — end-to-end system flow
+%% Data flows one way; downstream components are read-only views of upstream truth.
+
+flowchart LR
+    A[Market Data Sources] --> B[Hypothesis Generator]
+    B --> C[Experiment Runner]
+    C --> D[(Event-Driven<br/>Tracking System)]
+    D --> E[Projections]
+    E --> F[Research Lineage Graph]
+    E --> G[Reports]
+    E --> H[Dashboard]
+
+    classDef core fill:#1f2937,stroke:#60a5fa,color:#e5e7eb;
+    classDef io fill:#0f172a,stroke:#34d399,color:#e5e7eb;
+    class B,C,D,E core;
+    class A,F,G,H io;
