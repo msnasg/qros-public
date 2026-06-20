@@ -2,6 +2,11 @@
 
 A complete, end-to-end research run — from a falsifiable idea to a permanent verdict. This example deliberately shows a **refuted** result, because rejecting ideas honestly is the system's core value.
 
+> **One illustrative example, not the whole story.** This single run shows *how* the engine reaches a verdict.
+> For *what the program actually found* across its full research arc — including the one real before-cost edge and
+> why it is not deployable — see [Research Findings](RESEARCH_FINDINGS.md), [Framework Evolution](FRAMEWORK_EVOLUTION.md),
+> and [Current State](CURRENT_STATE.md).
+
 ## The hypothesis
 
 > **"After a candle with an unusually long upper wick (rejection of higher prices), price falls over the next 1–3 hours."**

@@ -75,4 +75,9 @@ Underneath the simple pipeline sits a set of **research validation rules** that 
 
 ## Outcome
 
-A growing body of validated edges and permanently recorded rejections — a knowledge base where every entry can be traced back to the exact data and test that produced it.
+A traceable knowledge base where every entry can be rebuilt from the exact data and test that produced it. In
+practice, the **large majority of that knowledge is rejections** — most market ideas are wrong, and the system's
+value is in establishing that honestly. To date the program has produced **one** real *before-cost* edge, which
+it has characterized down to a **capacity-limited, walk-forward-fragile candidate that is not deployable** (see
+[Research Findings](RESEARCH_FINDINGS.md) and [Current State](CURRENT_STATE.md)). No profitable or deployable
+strategy is claimed — the outcome is *understanding*, not a signal.

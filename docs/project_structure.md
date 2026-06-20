@@ -6,13 +6,23 @@ This public repository is a curated overview of the system. It communicates the 
 
 ```
 qros-public/
-├── README.md                     # Portfolio overview: problem, philosophy, capabilities
+├── README.md                     # Portfolio overview: vision, philosophy, findings, status, roadmap
+├── PUBLIC_REPO_AUDIT.md          # Gap analysis driving the latest documentation update
 └── docs/
+    ├── PROJECT_STORY.md          # The research journey, plainly told
+    ├── RESEARCH_FINDINGS.md      # Regime / execution / capacity / event / validation results
+    ├── MARKET_DISCOVERIES.md     # What was learned about crypto market structure
+    ├── LESSONS_LEARNED.md        # False positives, lookahead bugs, discipline improvements
+    ├── FRAMEWORK_EVOLUTION.md    # The 11-stage research arc
+    ├── CURRENT_STATE.md          # What we know / don't / falsified / promising
+    ├── ROADMAP.md                # Reality-aligned next steps
     ├── system_overview.md        # The mental model and how the pieces fit together
     ├── architecture.md           # The pipeline, component by component
-    ├── hypothesis_example.md     # How one falsifiable claim is structured
-    ├── example_run.md            # A complete run, from idea to verdict
+    ├── hypothesis_example.md     # How one falsifiable claim is structured (one example of many)
+    ├── example_run.md            # A complete run, from idea to verdict (a representative rejection)
     ├── project_structure.md      # This file
+    ├── dashboard.html            # Interactive public overview (GitHub-Pages friendly)
+    ├── assets/                   # Publication-quality narrative figures (SVG + PNG)
     └── diagrams/
         └── system_flow.mmd       # End-to-end Mermaid diagram
 ```
@@ -28,7 +38,7 @@ quant-research-os/
 ├── experiments/         # Deterministic tests + measured evidence (isolated per run)
 ├── tracking/            # Append-only, event-driven record of everything that happened
 ├── projections/         # Read-only views derived by replaying tracked events
-├── knowledge/           # Validated edges + permanently recorded rejections
+├── knowledge/           # Validated findings + permanently recorded rejections (mostly rejections)
 ├── lineage/             # The research lineage graph linking ideas, tests, and outcomes
 ├── reports/             # Human-readable summaries rendered from projections
 └── dashboard/           # Read-only visual exploration layer

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Quant Research OS — Public Research Dashboard</title>
+<meta name="description" content="A falsification-first market-research program. One real gross edge found; characterized down to a capacity-limited, non-deployable candidate. Not a trading signal."/>
+<style>
+  :root{--ink:#1b1f27;--mute:#6b7280;--line:#e5e7eb;--bg:#f7f8fa;--card:#fff;
+        --green:#1a9850;--red:#d73027;--amber:#f0a202;--blue:#2b6cb0;--purple:#6d28d9;}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  header{background:linear-gradient(120deg,#11161f,#243044);color:#fff;padding:28px 30px}
+  header h1{margin:0;font-size:23px} header p{margin:7px 0 0;color:#c7d2e0;font-size:13.5px;max-width:760px}
+  .badge{display:inline-block;margin-top:12px;margin-right:6px;padding:5px 12px;border-radius:20px;font-weight:700;font-size:12.5px}
+  .b-amber{background:var(--amber);color:#1b1f27} .b-dark{background:#0f172a;color:#cbd5e1}
+  nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 14px;display:flex;gap:6px;flex-wrap:wrap;z-index:5}
+  nav a{font-size:13px;color:var(--mute);text-decoration:none;padding:5px 9px;border-radius:7px}
+  nav a:hover{background:var(--bg);color:var(--ink)}
+  main{max-width:1080px;margin:0 auto;padding:22px 18px 80px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:16px 0;scroll-margin-top:56px}
+  h2{margin:0 0 12px;font-size:18px} h3{font-size:13.5px;margin:14px 0 4px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:6px 0}
+  .kpi{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+  .kpi b{display:block;font-size:21px} .kpi span{color:var(--mute);font-size:12px}
+  figure{margin:10px 0} figure img{width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
+  figcaption{color:var(--mute);font-size:12px;margin-top:4px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0}
+  th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)} th{color:var(--mute);font-weight:600}
+  .pill{display:inline-block;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:600;color:#fff}
+  .g{background:var(--green)} .r{background:var(--red)} .a{background:var(--amber);color:#1b1f27} .b{background:var(--blue)}
+  ul{margin:6px 0 6px 18px} li{margin:3px 0} a.link{color:var(--blue)}
+  .disclaimer{font-size:12.5px;color:var(--mute);border-top:1px solid var(--line);margin-top:18px;padding-top:12px}
+  footer{max-width:1080px;margin:0 auto;padding:0 18px 50px;color:var(--mute);font-size:12.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Quant Research OS — Public Research Dashboard</h1>
+  <p>A falsification-first laboratory for crypto-market research. Its output is honest verdicts — mostly
+     rejections — plus one real gross edge characterized down to a <b>capacity-limited, non-deployable</b> candidate.
+     <b>This is not a trading signal and claims no profitable strategy.</b></p>
+  <span class="badge b-amber">Best candidate: CAPACITY-LIMITED — not deployable</span>
+  <span class="badge b-dark">Falsification-first · reproducible · causal-only</span>
+</header>
+<nav>
+  <a href="#overview">Overview</a><a href="#journey">Research Journey</a><a href="#frameworks">Frameworks</a>
+  <a href="#discoveries">Market Discoveries</a><a href="#lessons">Lessons Learned</a>
+  <a href="#status">Current Status</a><a href="#roadmap">Roadmap</a>
+</nav>
+<main>
+  <section id="overview"><h2>Overview</h2>
+    <div class="kpis">
+      <div class="kpi"><b>1</b><span>real gross edge found (of many tested)</span></div>
+      <div class="kpi"><b>~1.5</b><span>gross quality score (Sharpe, illustrative)</span></div>
+      <div class="kpi"><b>~85–90%</b><span>of gross edge lost to turnover cost</span></div>
+      <div class="kpi"><b>~1/4</b><span>out-of-sample windows positive (the blocker)</span></div>
+      <div class="kpi"><b>boutique</b><span>capacity — not institutional scale</span></div>
+    </div>
+    <p>The program tested the classic playbook (carry, mean reversion, factor models) — all failed after costs —
+    then discovered a single real <em>before-cost</em> edge (a long-gamma / breakout-style family) that is
+    causally tied to market-breaking events. Six execution and allocation frameworks later, its honest verdict is
+    <span class="pill a">CAPACITY-LIMITED</span>: net-positive only under passive execution at modest capital, and
+    reliable in only ~1 of 4 time windows. The remaining blocker is market <b>non-stationarity</b>, not execution.</p>
+  </section>
+
+  <section id="journey"><h2>Research Journey</h2>
+    <figure><img src="assets/research_journey_timeline.png" alt="research journey timeline"/>
+      <figcaption>From classic hypotheses → non-stationarity → event-driven reframing → execution & capacity reality.</figcaption></figure>
+    <figure><img src="assets/alpha_discovery_funnel.png" alt="alpha discovery funnel"/>
+      <figcaption>Many ideas → one gross edge → net level recovered → fails the stability bar → none deployable.</figcaption></figure>
+    <p class="disclaimer">Narrative: <a class="link" href="PROJECT_STORY.md">PROJECT_STORY.md</a> · decision logic:
+      <a class="link" href="assets/research_decision_tree.png">research decision tree</a>.</p>
+  </section>
+
+  <section id="frameworks"><h2>Frameworks</h2>
+    <figure><img src="assets/framework_evolution_map.png" alt="framework evolution map"/>
+      <figcaption>Eleven frameworks, each built because the previous one hit a wall.</figcaption></figure>
+    <table><thead><tr><th>Stage</th><th>Discovery</th></tr></thead><tbody>
+      <tr><td>Hypothesis / Regime / Stability</td><td>classic edges fail; markets are non-stationary</td></tr>
+      <tr><td>Change-point / Strategy-family</td><td>opportunity clusters in events; one breakout-style gross edge</td></tr>
+      <tr><td>Execution attribution / research</td><td>turnover cost wall; turnover cut recovers net <em>level</em></td></tr>
+      <tr><td>Allocation / Meta-strategy</td><td>sizing/leverage inert; edge is <em>un-schedulable</em></td></tr>
+      <tr><td>Event-driven / Execution reality</td><td>gross event edge real; passive execution → capacity-limited</td></tr>
+    </tbody></table>
+    <p class="disclaimer">Full account: <a class="link" href="FRAMEWORK_EVOLUTION.md">FRAMEWORK_EVOLUTION.md</a>.</p>
+  </section>
+
+  <section id="discoveries"><h2>Market Discoveries</h2>
+    <figure><img src="assets/market_structure_evolution.png" alt="market structure evolution"/></figure>
+    <ul>
+      <li><b>Non-stationary</b> — stable, schedulable structure is largely absent.</li>
+      <li><b>Event-driven</b> — opportunity concentrates around disruptions, not calm.</li>
+      <li><b>Cost-dominated</b> — turnover and microstructure decide net outcomes.</li>
+      <li><b>Liquidity-tiered</b> — edges hide in the illiquid tail; capacity is strategy-specific.</li>
+      <li><b>Execution-sensitive</b> — passive vs aggressive placement is first-order.</li>
+      <li><b>Time-unstable</b> — a real edge can still be reliable only a fraction of the time.</li>
+    </ul>
+    <figure><img src="assets/event_driven_research_map.png" alt="event driven research map"/>
+      <figcaption>Only the breakout-style family rises monotonically with event intensity (before costs).</figcaption></figure>
+    <p class="disclaimer">Detail: <a class="link" href="MARKET_DISCOVERIES.md">MARKET_DISCOVERIES.md</a>.</p>
+  </section>
+
+  <section id="lessons"><h2>Lessons Learned</h2>
+    <p>Discipline did not decorate the conclusions — it <b>changed</b> them.</p>
+    <ul>
+      <li><b>A "fully deployable" result was a lookahead bug.</b> A robustness metric used future-aware
+        information and briefly read 3/4 windows; corrected to past-only, it <b>collapsed to 1/4</b>.</li>
+      <li><b>False positives eliminated:</b> a negative-before-cost signal; a controller that "won" by holding cash; degenerate edge cases.</li>
+      <li><b>Failed assumptions:</b> stable regimes; execution-alone deployability; sizing/leverage as return; taker-cost as the right model.</li>
+    </ul>
+    <p class="disclaimer">Detail: <a class="link" href="LESSONS_LEARNED.md">LESSONS_LEARNED.md</a>.</p>
+  </section>
+
+  <section id="status"><h2>Current Status</h2>
+    <figure><img src="assets/execution_cost_waterfall.png" alt="execution cost waterfall"/>
+      <figcaption>Most of the gross edge is lost to turnover before it reaches a book.</figcaption></figure>
+    <p><b>Best candidate:</b> a long-gamma / breakout-style family, traded passively, at boutique scale —
+    <span class="pill a">CAPACITY-LIMITED, not deployable</span>. Net is attractive in aggregate but
+    walk-forward-fragile (~1/4 windows). The single blocker is non-stationarity.</p>
+    <p class="disclaimer">Snapshot: <a class="link" href="CURRENT_STATE.md">CURRENT_STATE.md</a> ·
+      findings: <a class="link" href="RESEARCH_FINDINGS.md">RESEARCH_FINDINGS.md</a>.</p>
+  </section>
+
+  <section id="roadmap"><h2>Roadmap</h2>
+    <figure><img src="assets/capacity_curve.png" alt="capacity curve"/>
+      <figcaption>Net-positive only at modest capital; passive execution roughly doubles net vs aggressive.</figcaption></figure>
+    <ul>
+      <li><b>1 ·</b> Robustness / non-stationarity study of the walk-forward instability (the one blocker).</li>
+      <li><b>2 ·</b> Real order-book validation of the passive-execution capacity result.</li>
+      <li><b>3 ·</b> Second, uncorrelated edge discovery (for scale and rotation).</li>
+      <li><b>4 ·</b> Capacity-aware, portfolio-level, and adaptive-systems research.</li>
+    </ul>
+    <p class="disclaimer">Detail: <a class="link" href="ROADMAP.md">ROADMAP.md</a>.</p>
+  </section>
+
+  <div class="disclaimer">This dashboard and repository are a sanitized public portfolio of a private research
+    system. They communicate design, philosophy, and findings without exposing implementation, signal
+    construction, raw data, or execution internals. No content is investment advice or a profitable strategy.</div>
+</main>
+<footer>Quant Research OS · public research dashboard · generated 2026-06-20 · static HTML, GitHub-Pages friendly.</footer>
+</body>
+</html>
