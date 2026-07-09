@@ -4,8 +4,8 @@ A complete, end-to-end research run — from a falsifiable idea to a permanent v
 
 > **One illustrative example, not the whole story.** This single run shows *how* the engine reaches a verdict.
 > For *what the program actually found* across its full research arc — including the one real before-cost edge and
-> why it is not deployable — see [Research Findings](RESEARCH_FINDINGS.md), [Framework Evolution](FRAMEWORK_EVOLUTION.md),
-> and [Current State](CURRENT_STATE.md).
+> why it is not deployable — see [Research Summary](../RESEARCH_SUMMARY.md), [Framework Evolution](FRAMEWORK_EVOLUTION.md),
+> and [Project History](../PROJECT_HISTORY.md).
 
 ## The hypothesis
 

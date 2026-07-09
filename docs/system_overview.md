@@ -77,7 +77,10 @@ Underneath the simple pipeline sits a set of **research validation rules** that 
 
 A traceable knowledge base where every entry can be rebuilt from the exact data and test that produced it. In
 practice, the **large majority of that knowledge is rejections** — most market ideas are wrong, and the system's
-value is in establishing that honestly. To date the program has produced **one** real *before-cost* edge, which
-it has characterized down to a **capacity-limited, walk-forward-fragile candidate that is not deployable** (see
-[Research Findings](RESEARCH_FINDINGS.md) and [Current State](CURRENT_STATE.md)). No profitable or deployable
-strategy is claimed — the outcome is *understanding*, not a signal.
+value is in establishing that honestly. Across its full life the program confirmed **real, causally-anchored
+information** (event intensity, order flow, volatility magnitude, higher-timeframe trend) but found **no single
+scalable robust alpha** in directional perpetual price data — a conclusion reached independently on an 8h grid, in
+the microstructure, across a 360-million-bar intraday lake, and by a genetic search. Its durable outputs are
+**infrastructure and knowledge**, plus one thin, survivable production book. No scalable profitable strategy is
+claimed — the outcome is *understanding*, not a signal. See [Research Summary](../RESEARCH_SUMMARY.md),
+[Project History](../PROJECT_HISTORY.md), and [Negative Results](../NEGATIVE_RESULTS.md).

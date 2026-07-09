@@ -3,6 +3,10 @@
 > The program advanced as a **chain of frameworks**, each built because the previous one hit a wall. For every
 > stage: *what was believed, what was tested, what was discovered, and why the framework had to evolve.* This is
 > a conceptual account — no signal construction, parameters, or datasets are disclosed.
+>
+> This document details the **eleven stages of the first research campaign** (Era II), which ended at the Execution
+> Reality Layer. The program then continued through three further eras (microstructure, the intraday data lake, and
+> strategy engineering); those are summarized at the end and told in full in [`../PROJECT_HISTORY.md`](../PROJECT_HISTORY.md).
 
 ![Framework evolution map](assets/framework_evolution_map.png)
 
@@ -94,3 +98,29 @@ Hypothesis Testing → Regime Research → Stability Research → Change-Point R
 Each framework removed exactly one explanation for the gross→net→deployable gap. What remains is a **single,
 well-characterized blocker**: walk-forward instability. The evolution is the value — not a strategy, but a map of
 *which doors were opened, what was behind each, and why the next door was the right one to try.*
+
+---
+
+## Beyond the framework chain — Eras III–VI
+
+The eleven stages above were the *first* research campaign. Its blocker — walk-forward instability driven by
+non-stationarity — was then attacked from three further angles, each a full era of work. In brief (full account in
+[`../PROJECT_HISTORY.md`](../PROJECT_HISTORY.md)):
+
+- **Era III — Microstructure Reality.** Rebuilt the data to recover signed order flow and simulated execution
+  order-by-order across a stack of evaluators, capped by a nested-walk-forward *robustness tribunal*. **Believed:** a
+  real edge hides at higher resolution. **Discovered:** *information without alpha* — order flow is net-negative after
+  cost, and **no strategy survives** the tribunal. The bottleneck is the execution transform, not the signal.
+- **Era IV — Profit-Seeking Inversion.** Relaxed the bar from "universally robust" to "survivable pocket."
+  **Discovered:** ~8 real low-beta pockets, but three independent capital engines agreed that **equal-weight-and-hold
+  is hard to beat** and management overlays overfit.
+- **Era V — The Intraday Data Lake.** Built a survivorship-complete full-universe lake (~552 symbols, ~360M bars) and
+  searched directional alpha with *replication* as the significance test. **Discovered:** **no deployable directional
+  intraday edge**; only volatility magnitude (non-directional) replicates. A reusable feature library survived.
+- **Era VI — Strategy Engineering.** Stopped searching for one signal and **assembled** weak, low-correlation edges
+  into a risk-managed production book (`EdgePortfolioV1`, positive in bull *and* falling markets at 8% DD), checked by
+  a genetic search (**no OOS survivor**). **Discovered:** the frame is right, but the binding constraint is a *second
+  uncorrelated edge*, which requires **orthogonal data** — the mandate of the successor project.
+
+The through-line across all six eras is one finding, reached five independent ways: **real information, no single
+scalable robust alpha, blocked by non-stationarity, execution cost, and the absence of orthogonal data.**

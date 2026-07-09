@@ -1,164 +1,153 @@
 # Quant Research OS
 
-> A research-grade quantitative **discovery system** for markets — and a transparent record of what it
-> found. Not a trading bot, and **not a profitable strategy**: a falsification-first laboratory whose primary
-> output is honest verdicts, most of them rejections.
+> A complete quantitative **research operating system** for crypto markets — and a transparent, archived record of
+> what it found. Its primary output is not a profitable strategy but **reusable research infrastructure and a
+> documented understanding of what works, what does not, and why.** That understanding is what defined and enabled
+> its successor project: **Strategy Engineering.**
 
-[![Status](https://img.shields.io/badge/status-active%20research-blue)](#)
-[![Architecture](https://img.shields.io/badge/architecture-event--driven-success)](#)
+[![Status](https://img.shields.io/badge/status-archived%20·%20research%20complete-blue)](#)
+[![Architecture](https://img.shields.io/badge/architecture-event--sourced-success)](#)
 [![Philosophy](https://img.shields.io/badge/philosophy-falsification--first-critical)](#)
-[![Reproducible](https://img.shields.io/badge/runs-fully%20reproducible-informational)](#)
-[![Result](https://img.shields.io/badge/best%20candidate-capacity--limited%2C%20not%20deployable-orange)](#)
+[![Data Lake](https://img.shields.io/badge/data%20lake-~552%20symbols%20·%20~360M%20bars-informational)](DATA_LAKE.md)
+[![Outcome](https://img.shields.io/badge/outcome-infrastructure%20%2B%20knowledge-orange)](#)
 
 ---
 
-## Vision
+## What this project is
 
-Build a market-research instrument that is **hard to fool — including hard for its own authors to fool** — and
-use it to learn how crypto markets are actually structured. The goal is not a signal; it is a **method** that
-converts every experiment, especially the failures, into permanent, auditable knowledge. Success is measured in
-*truthful verdicts*, not in profit.
+Quant Research OS is a falsification-first research platform built to answer one question honestly, at scale:
+**does crypto perpetual price data contain a durable, after-cost, deployable edge — and if not, exactly why not?**
 
-This repository is a public, sanitized portfolio of a larger private system. It communicates the design,
-philosophy, and **research findings** without exposing implementation, signal construction, raw data, or
-execution internals.
+Over its life the program designed a complete research operating system, built a massive crypto data lake, developed
+institutional-grade evaluation infrastructure, tested dozens of hypotheses across three independent data regimes,
+and documented every result — positive and negative. It answered its question completely, and in doing so produced
+the thing a research program is actually *for*: **a reusable body of engineering knowledge and infrastructure**, and
+a precise map of the search space. That map is what the next project builds on.
 
-## Research Philosophy
+This repository is a **public, sanitized, documentation-only** portfolio of a larger private system. It communicates
+design, philosophy, and findings **without exposing implementation, signal construction, raw data, or execution
+internals** (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
+
+## Research philosophy
 
 - **Falsification first.** Every hypothesis declares its null and its pass/fail rule *before* it is tested.
 - **Out-of-sample by default.** Thresholds are learned in-sample and judged on untouched out-of-sample data, after costs.
-- **No tuning toward a flattering result.** Parameters are pre-declared; results are reported as they fall.
+- **Significance is replication.** An edge must hold across many symbols, not pool into a single flattering p-value.
 - **Failure is data.** Rejected ideas are kept as first-class negative knowledge, never deleted.
-- **Causality is non-negotiable.** Any statistic that decides an action must use only information available at that moment.
+- **Causality is non-negotiable.** Any statistic that decides an action uses only information available at that moment.
 - **Reproducibility over convenience.** If a result cannot be rebuilt from pinned inputs, it does not count.
 
-## Architecture Overview
+## Architecture at a glance
 
-A one-way, append-only research pipeline. Nothing downstream can rewrite what happened upstream — that is the
-foundation of the system's trustworthiness.
+A one-way, append-only research pipeline feeds a data lake, an evaluation stack, and — for validated edges — a
+production layer. Nothing downstream can rewrite what happened upstream; that is the foundation of the system's
+trustworthiness. Full detail: [`ARCHITECTURE.md`](ARCHITECTURE.md).
 
 ```mermaid
 flowchart LR
-    A[Market Data<br/>versioned snapshots] --> B[Hypothesis<br/>Generator]
-    B --> C[Experiment<br/>Runner]
-    C --> D[(Event-Driven<br/>Tracking)]
-    D --> E[Projections]
-    E --> F[Lineage Graph]
-    E --> G[Reports]
-    E --> H[Dashboard]
-    subgraph Research-specific layers
-      I[Event-Intensity Field] --> C
-      J[Strategy-Family Lab] --> C
-      K[Execution Attribution] --> C
-      L[Capacity-Aware<br/>Execution Simulator] --> C
-    end
-    classDef core fill:#1f2937,stroke:#60a5fa,color:#e5e7eb;
-    classDef io fill:#0f172a,stroke:#34d399,color:#e5e7eb;
-    class B,C,D,E core; class A,F,G,H,I,J,K,L io;
+    D[Data platform<br/>~552 symbols · ~360M bars] --> R[Event-sourced<br/>research engine]
+    R --> EV[Evaluation stack<br/>cost · replication · nested WF]
+    EV --> K[(Knowledge base<br/>edges · features · cemetery)]
+    K --> P[Production layer<br/>EdgePortfolioV1 + Alpha Factory]
+    K -.prevents re-walking.-> R
+    classDef a fill:#1f2937,stroke:#60a5fa,color:#e5e7eb;
+    class D,R,EV,K,P a;
 ```
 
-Full walkthrough: [`docs/architecture.md`](docs/architecture.md) · philosophy: [`docs/system_overview.md`](docs/system_overview.md).
+## The research arc
 
-## Research Framework Evolution
-
-The program was not a single experiment but a **chain of frameworks**, each built because the previous one hit a
-wall. Each stage isolated one explanation for why a real-looking edge failed to become a deployable one.
+The program ran as a **chain of frameworks across six eras**, each built because the previous one hit a wall, each
+isolating one explanation for why a real-looking edge failed to become a deployable one.
 
 ![Framework evolution map](docs/assets/framework_evolution_map.png)
 
 ```
-Hypothesis Testing → Regime Research → Stability Research → Change-Point Research
-→ Strategy-Family Research → Execution Attribution → Execution Research
-→ Capital Allocation → Meta-Strategy → Event-Driven Research → Execution Reality Layer
+Era I   Research Operating System    Era II  The Framework Chain (11 stages → Execution Reality Layer)
+Era III Microstructure Reality       Era IV  Profit-Seeking Inversion
+Era V   The Intraday Data Lake       Era VI  Strategy Engineering
 ```
 
-Stage-by-stage account: [`docs/FRAMEWORK_EVOLUTION.md`](docs/FRAMEWORK_EVOLUTION.md).
+Full story: [`PROJECT_HISTORY.md`](PROJECT_HISTORY.md) · stage-by-stage: [`docs/FRAMEWORK_EVOLUTION.md`](docs/FRAMEWORK_EVOLUTION.md).
 
-## Major Findings
+## Headline findings
 
-> Headline numbers below are **research outcomes**, framed to convey the science. They describe a
-> *non-deployable* candidate. No profitable strategy is claimed or implied.
+> Research outcomes, framed to convey the science. They describe non-deployable candidates and one thin production
+> book. No scalable profitable strategy is claimed. Detail in [`RESEARCH_SUMMARY.md`](RESEARCH_SUMMARY.md).
 
 ![Alpha discovery funnel](docs/assets/alpha_discovery_funnel.png)
 
-- **Classic edges failed.** Carry, mean reversion, and factor/residual approaches did not survive after costs.
-- **Markets are non-stationary.** Regimes do not repeat reliably; *which* state is profitable cannot be learned
-  from the past and applied to the future. **Fixed-regime scheduling is not deployable.**
-- **One real gross edge exists.** A long-gamma / breakout-style family showed a genuine *before-cost* quality
-  score (Sharpe ≈ 1.5) that is **causally tied to market-breaking events**.
-- **A turnover cost wall dominates.** Most of that gross edge (~85–90%) is consumed by the cost of trading too often.
-- **A liquidity mirage.** The edge concentrates in **less-liquid assets**; filtering to liquid names destroys it.
-- **Execution mode is first-order.** Switching from aggressive to **passive** order placement roughly **doubled**
-  the net result and moved the candidate from "untradable" to a small viable band.
-- **Capacity is limited.** The opportunity is net-positive only below a clear capital ceiling — a **boutique niche**.
-- **Instability is the blocker.** Even net-positive configurations are reliable in only ~1 of 4 out-of-sample
-  windows. This is a property of market non-stationarity, not of execution.
+- **Information is real; a single scalable robust alpha is not** — confirmed independently on an 8h grid, in the
+  microstructure, across a 360M-bar intraday lake, and by a genetic search.
+- **Markets are non-stationary.** Regimes do not repeat reliably; fixed-regime scheduling is not deployable.
+- **One real gross edge exists** (a long-gamma / breakout family, event-anchored) — but it is turnover-cost-fragile,
+  liquidity-trapped, and walk-forward-unstable.
+- **Execution is a first-order driver.** Turnover consumed ~85–90% of the one gross edge; passive execution roughly
+  doubled net.
+- **Information ≠ alpha.** Order flow carries a gross signal that is net-negative after realistic cost.
+- **No directional intraday edge.** Only volatility magnitude (non-directional) replicates across the full universe.
+- **Combining weak edges works — thinly.** `EdgePortfolioV1` is positive in *both* a bull and a falling market at an
+  8% drawdown; the binding constraint on doing better is a *second uncorrelated edge*, which requires orthogonal data.
 
-Detail: [`docs/RESEARCH_FINDINGS.md`](docs/RESEARCH_FINDINGS.md) · market structure: [`docs/MARKET_DISCOVERIES.md`](docs/MARKET_DISCOVERIES.md).
+## Why the discipline matters
 
-## Lessons Learned
+The program's conclusions are trustworthy **because several were overturned by its own checks.** A configuration once
+read "fully deployable" (walk-forward 3/4) — until review found it depended on a **lookahead bug**; corrected to
+past-only, it collapsed to 1/4. Other apparent wins were eliminated the same way (a negative-gross signal, a
+controller that "won" only by holding cash, management overlays that overfit). Discipline did not decorate the
+conclusions; it *changed* them. See [`LESSONS_LEARNED.md`](LESSONS_LEARNED.md) and [`NEGATIVE_RESULTS.md`](NEGATIVE_RESULTS.md).
 
-The discipline did not decorate the conclusions — **it changed them.**
+## The outcome, and the evolution
 
-- **A "fully deployable" result was a lookahead bug.** A robustness metric briefly read 3-of-4 out-of-sample
-  windows; the statistic had used whole-sample (future-aware) information. Corrected to past-only, it **collapsed to 1-of-4.**
-- **Several false positives were eliminated:** a signal with negative before-cost edge; a controller that
-  "improved" results only by holding cash; degenerate edge cases.
-- **Assumptions that failed:** stable regimes; "execution alone can fix it"; "smart sizing/leverage adds return";
-  "aggressive (taker) costs are the right execution model."
-- **Methodology improvements that resulted:** causal-only thresholds; constant-average-leverage comparisons;
-  strict in-sample-calibrate / out-of-sample-test separation; reconciliation of every result to ground truth.
-
-Full account: [`docs/LESSONS_LEARNED.md`](docs/LESSONS_LEARNED.md).
-
-## Current Status
-
-![Execution cost waterfall](docs/assets/execution_cost_waterfall.png)
-
-- **Best candidate:** a long-gamma / breakout-style family, traded **passively** with reduced turnover, at
-  **boutique scale**. Net quality is attractive in aggregate but **walk-forward-fragile (≈1/4 windows).**
-- **Classification:** **CAPACITY-LIMITED — not deployable.** It is a characterized near-miss, not a product.
-- **The single blocker:** time-instability (non-stationarity) of the edge. It survived every execution and
-  allocation fix attempted.
-
-Living snapshot: [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md).
-
-## Future Roadmap
-
-![Capacity curve](docs/assets/capacity_curve.png)
-
-1. **Robustness / non-stationarity study** of the candidate's walk-forward instability — the one blocker. *(Highest value.)*
-2. **Real order-book validation** of the passive-execution capacity result before any capital decision.
-3. **Second, uncorrelated edge discovery** — the only path to scale and to a rotation mechanism.
-4. **Capacity-aware & portfolio-level research**; longer-term, **adaptive systems** that respond to non-stationarity.
-
-Detail: [`docs/ROADMAP.md`](docs/ROADMAP.md).
+The project reached its intended research conclusion. Its durable products are an **event-sourced research engine, a
+360-million-bar data lake, a uniform edge evaluator, a validated feature library, a failure-mode library, and a
+documented map of what works and what does not.** That is exactly what a strategy-engineering practice needs as its
+foundation — so the program **evolved by design into its successor**, shifting from *searching for alpha* to
+*engineering systems from known weak edges and orthogonal data*. See [`FUTURE_WORK.md`](FUTURE_WORK.md).
 
 ---
 
-## Documentation
+## Repository index
 
+### Start here
 | Document | What's inside |
 |---|---|
-| [Project Story](docs/PROJECT_STORY.md) | The research journey, plainly told |
-| [Research Findings](docs/RESEARCH_FINDINGS.md) | Regime / execution / capacity / event / validation results |
-| [Market Discoveries](docs/MARKET_DISCOVERIES.md) | What was learned about crypto market structure |
-| [Lessons Learned](docs/LESSONS_LEARNED.md) | False positives, lookahead bugs, discipline improvements |
-| [Framework Evolution](docs/FRAMEWORK_EVOLUTION.md) | The 11-stage research arc |
-| [Current State](docs/CURRENT_STATE.md) | What we know / don't / falsified / promising |
-| [Roadmap](docs/ROADMAP.md) | Reality-aligned next steps |
-| [System Overview](docs/system_overview.md) · [Architecture](docs/architecture.md) | The research engine |
-| [Hypothesis Example](docs/hypothesis_example.md) · [Example Run](docs/example_run.md) | One idea, end to end |
-| [Interactive Dashboard](docs/dashboard.html) | Public overview (GitHub-Pages friendly) |
+| [`PROJECT_HISTORY.md`](PROJECT_HISTORY.md) | The complete research arc, all six eras |
+| [`RESEARCH_SUMMARY.md`](RESEARCH_SUMMARY.md) | Findings by research area + final state |
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | The whole platform: engine, data, evaluation, production |
+
+### The knowledge
+| Document | What's inside |
+|---|---|
+| [`LESSONS_LEARNED.md`](LESSONS_LEARNED.md) | Engineering knowledge, each tied to evidence |
+| [`NEGATIVE_RESULTS.md`](NEGATIVE_RESULTS.md) | The cemetery of rejections, documented professionally |
+| [`ENGINEERING_DECISIONS.md`](ENGINEERING_DECISIONS.md) | Design decisions and trade-offs (ADRs) |
+| [`EXPERIMENTS.md`](EXPERIMENTS.md) | A ledger of every major campaign and its verdict |
+| [`LIMITATIONS.md`](LIMITATIONS.md) | Honest perimeter around the findings |
+
+### The infrastructure
+| Document | What's inside |
+|---|---|
+| [`SYSTEM_COMPONENTS.md`](SYSTEM_COMPONENTS.md) | Catalog of every major subsystem |
+| [`DATA_LAKE.md`](DATA_LAKE.md) | The ~360M-bar, survivorship-complete data platform |
+| [`FUTURE_WORK.md`](FUTURE_WORK.md) | The Strategy Engineering pivot and roadmap |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Scope, boundaries, and how to engage |
+
+### Deeper reference
+| Document | What's inside |
+|---|---|
+| [`docs/`](docs/) | Engine reference, teaching artifacts, diagrams, dashboard, and archive ([`docs/README.md`](docs/README.md)) |
+| [`docs/FRAMEWORK_EVOLUTION.md`](docs/FRAMEWORK_EVOLUTION.md) · [`docs/MARKET_DISCOVERIES.md`](docs/MARKET_DISCOVERIES.md) | Stage-by-stage arc · market-structure discoveries |
+| [`docs/hypothesis_example.md`](docs/hypothesis_example.md) · [`docs/example_run.md`](docs/example_run.md) | One idea, end to end |
 
 ## What this is *not*
 
-- It does not execute trades or manage positions.
-- It does not optimize toward a target return, or tune signals to look good.
-- It does **not** contain a profitable or deployable strategy. The honest output is a body of rejections plus one
-  capacity-limited candidate that is **not** deployable.
+- It does not execute trades or manage positions (the research engine); the production strategies are a separate,
+  documented layer.
+- It does not optimize toward a target return or tune signals to look good.
+- It does **not** claim a scalable profitable strategy. The honest output is a large body of rejections, a thin
+  survivable production book, and — most importantly — **reusable infrastructure and knowledge.**
 
 ---
 
-*Public, sanitized portfolio overview of a larger private research system. It communicates design, philosophy,
-and findings without exposing internal implementation, signal construction, raw data, or execution internals.*
+*Public, sanitized, archived portfolio of a larger private research system. It communicates design, philosophy, and
+findings without exposing internal implementation, signal construction, raw data, or execution internals.*

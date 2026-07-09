@@ -1,6 +1,8 @@
-# Architecture
+# Architecture — The Research Engine
 
-A high-level view of how an idea travels through the system, from raw market data to a permanent verdict.
+A high-level view of how an idea travels through the system, from raw market data to a permanent verdict. This page
+details **Layer 1, the event-sourced research engine**. For the whole platform — data lake, evaluation stack, and
+production layer — see the root [`ARCHITECTURE.md`](../ARCHITECTURE.md).
 
 ## End-to-end flow
 

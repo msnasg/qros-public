@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Rebuildable projections / indexes (NOT source of truth — see LE-1.0)
+*.duckdb
+knowledge_base/index/
+data/raw_cache/
+
+# Local env / secrets
+.env
+
+# =========================
+# Generated Documents
+# =========================
+*.pdf
+*.docx
+*.epub
+
+# Generated manuals (Markdown outputs too if needed)
+QUANT_RESEARCH_OS_USER_MANUAL_EN.*
+QUANT_RESEARCH_OS_USER_MANUAL_FA.*
+
+# Optional: rendered reports
+/reports/
+/research_run/PLOTS/
+
+# =====================================
+# Freqtrade data (DO NOT COMMIT)
+# =====================================
+user_data/data/
+user_data/backtest_results/
+user_data/hyperopt_results/
+user_data/plot/
+user_data/logs/
+
+# Market data
+*.feather
+*.parquet
+
+# Optional caches
+*.sqlite
+*.db
+
+
+# Data files
+/data/
+*.feather
+*.pkl
+*.csv
+
+# Logs
+*_logs/
+**/_logs/
+*.log
+
+# Experiment outputs
+**/experiments/
+**/cache/
+
+# Generated results
+**/results*.json
+**/*_results.json
+**/*_results.csv
+
+
+# Data
+data/
+*.feather
+*.parquet
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.venv/
+venv/
+
+# Cache
+*.pkl
+*.pickle

@@ -65,6 +65,26 @@
 - **Practical implication.** Stability is a separate, harder bar than average profitability. A strategy can be
   net-positive on average and still undeployable because it is unreliable through time.
 
+## 9. Information is abundant; deployable alpha is not
+
+- **Observation.** Many signals carry genuine, causally-anchored *information* — yet almost none becomes a
+  deployable *alpha* once realistic execution is charged.
+- **Evidence.** Signed order flow (OFI/VPIN) had a small control-surviving gross signal but was net-negative after
+  fill/slippage/impact (−3 bps calm, −57 bps stressed); a nested-walk-forward tribunal over the whole microstructure
+  stack returned *no surviving strategy*.
+- **Practical implication.** Treat "this signal contains information" and "this signal is tradeable" as separate
+  claims with separate bars. The gap between them — the execution transform — is where most edges die.
+
+## 10. Significance is replication, not a p-value
+
+- **Observation.** On a large universe, some assets will look significant by chance; a per-symbol edge that does not
+  recur across many names is usually noise.
+- **Evidence.** Full-universe testing on a ~360-million-bar intraday lake **eliminated several five-symbol "edges"**
+  that had looked real on a convenient subset; the only property to replicate universally was volatility magnitude
+  (which is non-directional).
+- **Practical implication.** Demand cross-symbol replication before believing an edge — and build the data to make
+  that test possible (survivorship-complete, whole-universe).
+
 ---
 
 ## The composite picture
